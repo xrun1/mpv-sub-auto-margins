@@ -5,7 +5,7 @@ making long lines wrap past a certain width instead of letting them
 span the entire window's width.
 
 While you can pass options to mpv like
-`sub-ass-force-style='MarginL=250,MarginR=250`, the correct numbers to
+`sub-ass-force-style='MarginL=250,MarginR=250'`, the correct numbers to
 obtain the same effects always change depending on the resolution
 and ASS properties. This script automatically calculates them and sets the
 option when you open a video.
